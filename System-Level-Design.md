@@ -1,2 +1,2 @@
 Add system level info here
-![resources](https://docs.google.com/spreadsheets/d/e/2PACX-1vRWQKh9Sj_PEjtUjRGE08yVMjRE52LQ0oQavd9Z1PqK0OZ2r-dN4htiDRaiqYadDLHEksgcuIynwtI2/pubhtml?gid=2123454073&single=true)
+![resources](https://docs.google.com/spreadsheets/d/e/2PACX-1vRWQKh9Sj_PEjtUjRGE08yVMjRE52LQ0oQavd9Z1PqK0OZ2r-dN4htiDRaiqYadDLHEksgcuIynwtI2/pub?gid=2123454073&single=true&output=pdf)
