@@ -21,5 +21,5 @@ git clone https://github.com/GAVLab/ros_bno08x.git \
 Things that need to be changed: 
 - Change I2C addresses to reflect the actual address of the board/chip (0x4a for this project)
 - Raspberry Pi's have a known clock stretching issue with the I2C clock. So you need to set the rate in the src python scripts as well as in the /boot/blah blah blah
-- Had to set the clocks to 400k
+- Had to set the clocks to 400k \
 To do test run: roslaunch ros_bno08x bno08x.launch
