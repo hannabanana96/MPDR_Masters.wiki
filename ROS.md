@@ -21,6 +21,8 @@ Connect the UART pins from the GPS module to the UART GPIO pins on the Rasp Pi w
 
 In the ublox ROS package, set the serial port to ttyS0. \
 Update `launch/ublox_device.launch` to point to the corresponding parameter file. The `zed_f9p` parameter file worked for our purposes. 
+![gps_param](https://user-images.githubusercontent.com/39104484/111707412-3c1fe480-8801-11eb-8ed9-606a3eef9c1a.JPG)
+
 
 ## Lidar - Rplidar S1
 ROS Package: <https://github.com/Slamtec/rplidar_ros> \
