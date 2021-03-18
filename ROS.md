@@ -5,10 +5,22 @@ ROS Packages - links to repos
 These are tried and tested on [Ubuntu-Mate 20.04](https://ubuntu-mate.org/raspberry-pi/download/) (arm64), ROS Version: [Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu), on a [Raspberry Pi 4](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/), 8GB RAM
 
 # ROS Packages
-## GPS - Hardware: 
+## GPS - NEO-M9N: 
 ROS Package: <https://github.com/KumarRobotics/ublox> \
 git clone https://github.com/KumarRobotics/ublox.git \
-*Add what needs to change to get this to work
+Communication protocol with Rasp Pi: UART
+
+On the Raspberry Pi, UART needs to be enabled:
+> `/boot/firmware/config.txt` add/change `enable_uart 1` \
+> `/boot/sysconfig.txt` add/change `enable_uart 1`
+
+Also might need to set the baud rate for ttyS0 to 38400
+> $ stty -F /dev/ttyS0 38400
+
+Connect the UART pins from the GPS module to the UART GPIO pins on the Rasp Pi with 3.3V for power.
+
+In the ublox ROS package, set the serial port to ttyS0. \
+Update `launch/ublox_device.launch` to point to the corresponding parameter file. The `zed_f9p` parameter file worked for our purposes. 
 
 ## Lidar - Rplidar S1
 ROS Package: <https://github.com/Slamtec/rplidar_ros> \
