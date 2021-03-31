@@ -9,6 +9,7 @@ These are tried and tested on [Ubuntu-Mate 20.04](https://ubuntu-mate.org/raspbe
 ROS Package: <https://github.com/KumarRobotics/ublox> \
 git clone https://github.com/KumarRobotics/ublox.git \
 Communication protocol with Rasp Pi: UART
+Power: 3.3V
 
 On the Raspberry Pi, UART needs to be enabled:
 > `/boot/firmware/config.txt` add/change `enable_uart 1` \
