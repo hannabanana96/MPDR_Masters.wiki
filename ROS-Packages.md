@@ -20,6 +20,8 @@ Also might need to set the baud rate for ttyS0 to 38400
 > $ stty -F /dev/ttyS0 38400
 
 Connect the UART pins from the GPS module to the UART GPIO pins on the Rasp Pi with 3.3V for power.
+* TX on the GPS connects to RX on the Pi
+* RX on the GPS connects to TX on the Pi
 
 In the ublox ROS package, set the serial port to ttyS0. \
 Update `launch/ublox_device.launch` to point to the corresponding parameter file. The `zed_f9p` parameter file worked for our purposes. 
