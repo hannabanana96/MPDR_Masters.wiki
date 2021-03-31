@@ -8,7 +8,7 @@ These are tried and tested on [Ubuntu-Mate 20.04](https://ubuntu-mate.org/raspbe
 ## GPS - NEO-M9N: 
 ROS Package: <https://github.com/KumarRobotics/ublox> \
 git clone https://github.com/KumarRobotics/ublox.git \
-Communication protocol with Rasp Pi: UART
+Communication protocol with Rasp Pi: UART \
 Power: 3.3V
 
 On the Raspberry Pi, UART needs to be enabled:
