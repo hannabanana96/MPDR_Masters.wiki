@@ -14,6 +14,7 @@ Power: 3.3V
 On the Raspberry Pi, UART needs to be enabled:
 > `/boot/firmware/config.txt` add/change `enable_uart 1` \
 > `/boot/sysconfig.txt` add/change `enable_uart 1`
+Reboot to activate.
 
 Also might need to set the baud rate for ttyS0 to 38400
 > $ stty -F /dev/ttyS0 38400
