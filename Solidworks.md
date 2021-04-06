@@ -1,6 +1,11 @@
-Middle Acrylic Mount \
+# Acrylic Mounts
+* [Middle Acrylic Mount STL file](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/middleAcrylicMount.STL)
+([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/acrylicMount_1.SLDPRT))
+* [Back Acrylic Mount STL file ](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/backAcrylicMount.STL)
+([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/acrylicMount_3.SLDPRT))
 
-<a>
-  <img src='https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/middleAcrylicMount.JPG' style='width: 140px'>
-  <div style='width: 130px; text-align: center;'>I just love to visit this most beautiful place in all the world.</div>
-</a>
+
+<p align="center">
+  <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/middleAcrylicMount.JPG">
+  <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/backAcrylicMount.JPG">
+</p>
