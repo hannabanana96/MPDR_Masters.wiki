@@ -24,12 +24,17 @@
 * [Touch screen STL file](https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.STL)
 ([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.SLDPRT))
 
-
 <p align="center">
   <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.JPG">
 </p>
 
 # Wheel Encoder
+* [Wheel Encoder mount STL file](https://github.com/hannabanana96/MRPD_Masters/blob/main/wheelEncoderMounts/motor_final.STL)
+([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/wheelEncoderMounts/motor.SLDPRT))
+
+<p align="center">
+  <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/wheelEncoderMounts/wheelEncoder.JPG">
+</p>
 
 # XLR Charging Mount
 
