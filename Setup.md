@@ -4,6 +4,7 @@ Arduino lib: [AS5047P](https://www.arduino.cc/reference/en/libraries/as5047p/)
 # Setup Webserver
 Install Apache on the Raspberry Pi \
 <https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md>
+STILL IN PROGRESS
 
 # Setup Raspberry Pi 4 with Ubuntu Mate and ROS Noetic
 As far as I found, Ubuntu Mate 20.04 LTS is the current "best" distribution for running ROS Noetic on a Raspberry Pi 4. \
