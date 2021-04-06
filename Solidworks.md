@@ -1,1 +1,1 @@
-![fdsa](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/acrylicMount_1.STL)[fdsa](https://github.com/hannabanana96/MRPD_Masters/blob/main/acrylicMounts/acrylicMount_1.STL)
+<script src="https://embed.github.com/view/3d/hannabanana96/MRPD_Masters/main/acrylicMounts/acrylicMount_1.STL"></script>
