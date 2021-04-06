@@ -37,5 +37,11 @@
 </p>
 
 # XLR Charging Mount
+* [XLR charging mount STL file](https://github.com/hannabanana96/MRPD_Masters/blob/main/xlrChargingMount/xlrMount.STL)
+([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/xlrChargingMount/xlrMount.SLDPRT))
+
+<p align="center">
+  <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/xlrChargingMount/xlrcharging.JPG">
+</p>
 
 # Lasercut Mounting Plate
