@@ -21,6 +21,13 @@
 </p>
 
 # Touch Screen Mounts
+* [Touch screen STL file](https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.STL)
+([Solidworks SLDPRT](https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.SLDPRT))
+
+
+<p align="center">
+  <img src="https://github.com/hannabanana96/MRPD_Masters/blob/main/touchScreenMounts/touchscreenMount.JPG">
+</p>
 
 # Wheel Encoder
 
