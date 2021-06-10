@@ -1,6 +1,10 @@
-# Path Following and Obstacle Avoidance
-The path following implementation uses the [ROS navigation stack](http://wiki.ros.org/navigation) and is based off of tutorials provided in the ROS Wiki. There are two sensors needed for this [Lidar](https://hannabanana96.github.io/MPDR_Project/lidar/), and [WheelEncoder](https://hannabanana96.github.io/MPDR_Project/wheelEncoder/). Following the instructions on their respective pages for hardware/software bring up.
+# Navigation Stack Overview
+The [ROS Navigation stack](http://wiki.ros.org/navigation) is used for both path following and avoiding obstacles. This setup guide is based off of tutorials provided in the above linked ROS Wiki.
+> I strongly recommend reading through the entire ROS Navigation stack guide linked above before attempting to implement anything.
 
+There are two sensors needed for this [Lidar](https://github.com/hannabanana96/MPDR_Masters/wiki/05.1-Lidar), and [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders). Follow the instructions on their respective pages for hardware/software bring up.
+
+# Setup
 1. Following the [Configuring and Using the Navigation Stack tutorials](http://wiki.ros.org/navigation/Tutorials/), the first step is setting up the transform between the lidar and the base_link of the robot. If you are unfamiliar with transforms, the "Setting up the Lidar Transform" gives some explanation.
 * [Setting up the Lidar Transform Tutorial](http://wiki.ros.org/navigation/Tutorials/RobotSetup/TF). 
 * Our implementation of the lidar transform is found in our mpdr package, `lidar_tf.py`. Our implementation of the lidar also includes a scan_filter that filters out the area on the back of the robot where the touchscreen sits (so that the lidar doesn't see an "object" in the robot body. This is found in the mpdr package, `scan_filter.py`. 
