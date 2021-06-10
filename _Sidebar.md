@@ -12,5 +12,6 @@
 [Project Status](https://github.com/hannabanana96/MPDR_Masters/wiki/Project-Status) \
 -- [Chassis Upgrade](https://github.com/hannabanana96/MPDR_Masters/wiki/Chassis-Upgrade) \
 -- [Manual Controls](https://github.com/hannabanana96/MPDR_Masters/wiki/Manual-Controls) \
+-- [Path Following](https://github.com/hannabanana96/MPDR_Masters/wiki/Path-Following) \
 [Suggested Improvements](https://github.com/hannabanana96/MPDR_Masters/wiki/09.-Future-Improvements) \
 [Solidworks Files](https://github.com/hannabanana96/MPDR_Masters/wiki/06.-Solidworks)
