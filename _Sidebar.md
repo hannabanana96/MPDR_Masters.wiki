@@ -15,6 +15,6 @@
 -- [Manual Controls](https://github.com/hannabanana96/MPDR_Masters/wiki/Manual-Controls) \
 -- [Path Following](https://github.com/hannabanana96/MPDR_Masters/wiki/Path-Following) \
 -- [Obstacle Avoidance](https://github.com/hannabanana96/MPDR_Masters/wiki/Obstacle-Avoidance) \
--- [GPS Live Tracking](https://github.com/hannabanana96/MPDR_Masters/wiki/Obstacle-Avoidance) \
+-- [GPS Live Tracking](https://github.com/hannabanana96/MPDR_Masters/wiki/GPS-Live-Tracking) \
 [Suggested Improvements](https://github.com/hannabanana96/MPDR_Masters/wiki/09.-Future-Improvements) \
 [Solidworks Files](https://github.com/hannabanana96/MPDR_Masters/wiki/06.-Solidworks)
