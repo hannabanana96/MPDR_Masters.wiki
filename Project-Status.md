@@ -1,8 +1,10 @@
-# Manual Controls
-[![Manual Controls](http://img.youtube.com/vi/bQLGv6PKQOc/0.jpg)](http://www.youtube.com/watch?v=bQLGv6PKQOc "Delivery Robot Project: Manual Controls")
+# Contents
+* [Chassis Upgrade](https://github.com/hannabanana96/MPDR_Masters/wiki/Chassis-Upgrade)
+* [Manual Controls](https://github.com/hannabanana96/MPDR_Masters/wiki/Manual-Controls)
+* [Path Following](https://github.com/hannabanana96/MPDR_Masters/wiki/Path-Following)
+* [Obstacle Avoidance](https://github.com/hannabanana96/MPDR_Masters/wiki/Obstacle-Avoidance)
+* [GPS Live Tracking](https://github.com/hannabanana96/MPDR_Masters/wiki/GPS-Live-Tracking)
 
-# Autonomous Navigation (4 Goals)
-[![Autonomous Navigation](http://img.youtube.com/vi/ieT5pbR8OM8/0.jpg)](http://www.youtube.com/watch?v=ieT5pbR8OM8 "Delivery Robot Project: Autonomous Navigation")
 
 # Obstacle Avoidance
 [![Obstacle Avoidance](http://img.youtube.com/vi/PTIseMlOFto/0.jpg)](http://www.youtube.com/watch?v=PTIseMlOFto "Delivery Robot Project: Obstacle Avoidance")
