@@ -1,4 +1,3 @@
-[![Manual Controls](http://img.youtube.com/vi/bQLGv6PKQOc/0.jpg)](http://www.youtube.com/watch?v=bQLGv6PKQOc "Delivery Robot Project: Manual Controls")
 
 There were two implementations of manual controls: using a joystick on a webpage, and using a ROS package [teleop_twist_keyboard](http://wiki.ros.org/teleop_twist_keyboard). 
 
@@ -25,5 +24,8 @@ To run:
 
 ![Webpage Joystick](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/manual_controls_small.png)
 
-## Future Manual Controls Improvements/Suggestions
+# Video
+[![Manual Controls](http://img.youtube.com/vi/bQLGv6PKQOc/0.jpg)](http://www.youtube.com/watch?v=bQLGv6PKQOc "Delivery Robot Project: Manual Controls")
+
+# Future Improvements/Suggestions
 I recommend removing the joystick from the Web App, and strictly using the ROS teleop package. Using the web page to control the robot is limiting such that it can only be used where there is network connectivity. The ROS teleop package fulfilled our goal of being able to manually control the movement of the robot for testing purposes.
