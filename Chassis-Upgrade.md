@@ -1,9 +1,11 @@
 To help with development, the sensors were moved out of the container on to a laser cut acrylic sheet. This enabled easier debugging of the sensors connections and removal of the pi/sensors. The acrylic sheet is held up by custom 3D printed mounts that connect to the metal bars of the chassis. Files for the 3D printed and lasercut parts can be found [here](https://github.com/hannabanana96/MPDR_Masters/wiki/06.-Solidworks). 
 
 Previous Chassis:
+
 ![Original Robot](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/robot_original_small.jpg)
 
 Current Chassis: 
+
 ![New Robot](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/robo_1_small.jpg)
 
 ## Future Chassis Improvements/Suggestions
