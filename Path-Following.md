@@ -6,6 +6,9 @@ Path the Robot took (this is looking at the odometry topic) \
 
 [![Autonomous Navigation](http://img.youtube.com/vi/ieT5pbR8OM8/0.jpg)](http://www.youtube.com/watch?v=ieT5pbR8OM8 "Delivery Robot Project: Autonomous Navigation")
 
+Notes: \
+The path that the robot actually creates is straight to each goal. However as we can see in the picture, the robot's actual position is serpentine which is not perfect. 
+
 # Autonomous Navigation (3 Goals - Small Area)
 This was early in our testing, getting the robot to navigate to three goals. \
 ![3 Goal Nav](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/3_goal_nav.jpg)
@@ -24,3 +27,6 @@ The end goal of the system is to eventually navigate via GPS coordinates. Theref
 
 ## Differential Drive Controller
 I also recommend implementing a diff_drive_controller that acts as an in-between for the /cmd_vel command velocity topic to the motor controller. Right now, there is no PID loop controlling the motors, so there is no accuracy between the command velocity of the robot body and the actual velocity of the wheels. I think the diff_drive_controller would help with this such that when you tell the robot to move a 1m/s, both the wheel would move somewhat the same speed because of the PID loop. Right now, there is a serpentine pattern that occurs which I think is caused by the uneven distribution of power being sent to the motors. 
+
+## Navigation Stack Param Files
+Look more into the variables and parameters that can be set in the yaml param files for the Navigation stack. I didn't have much time to dive into this. 
