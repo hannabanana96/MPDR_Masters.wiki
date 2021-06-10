@@ -9,6 +9,7 @@
 -- [Bumpers](https://github.com/hannabanana96/MPDR_Masters/wiki/05.6-Bumpers) \
 -- [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders) \
 [Navigation Stack Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) \
+-- [Goal Navigation Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Goal-Navigation-Setup) \
 [Project Status](https://github.com/hannabanana96/MPDR_Masters/wiki/Project-Status) \
 -- [Chassis Upgrade](https://github.com/hannabanana96/MPDR_Masters/wiki/Chassis-Upgrade) \
 -- [Manual Controls](https://github.com/hannabanana96/MPDR_Masters/wiki/Manual-Controls) \
