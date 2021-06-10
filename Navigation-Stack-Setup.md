@@ -23,6 +23,10 @@ There are two sensors needed for this [Lidar](https://github.com/hannabanana96/M
 * [`local_costmap_params.yaml`](http://wiki.ros.org/navigation/Tutorials/RobotSetup)
 * [`base_local_planner_params.yaml`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/config/base_local_planner_params.yaml)
 * [`move_base.launch`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/launch/move_base.launch)
+
+**These files are where you can modify/edit the path following and obstacle avoidance parameters.**
+
+
 * The ROS navigation stack tutorial requires a map for move_base.launch (launches the ROS navigation stack). An empty map and be utilized by adding an all white pgm file. Alternatively, a map can be created of your surrounding area with the lidar and the [slam_gmapping](http://wiki.ros.org/navigation/Tutorials/RobotSetup) ROS package. Follow the previous slam_gmapping tutorial to create a map for the navigation stack. 
 * In move_base.launch (launches the navigation stack), it uses AMCL as the localization algorithm. The robot is a differential drive robot, so make sure to change the AMCL launch from amcl_omni.launch to amcl_diff.launch.
 
