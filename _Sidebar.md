@@ -10,3 +10,4 @@
 -- [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders) \
 [Navigation Stack Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) \
 [Project Status and Improvements ('20 '21)](https://github.com/hannabanana96/MPDR_Masters/wiki/Project-Status-and-Improvements-('20-'21))
+[Solidworks Files](https://github.com/hannabanana96/MPDR_Masters/wiki/06.-Solidworks)
