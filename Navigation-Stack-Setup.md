@@ -22,14 +22,14 @@ There are two sensors needed for this [Lidar](https://github.com/hannabanana96/M
 * [`global_costmap_params.yaml`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/config/global_costmap_params.yaml)
 * [`local_costmap_params.yaml`](http://wiki.ros.org/navigation/Tutorials/RobotSetup)
 * [`base_local_planner_params.yaml`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/config/base_local_planner_params.yaml)
-* [`move_base.launch`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/launch/robot_configuration.launch)
-* The ROS navigation stack tutorial requies a map for move_base.launch (launches the ROS navigation stack). An empty map and be utilized by adding an all white pgm file. Alternatively, a map can be created of your surrouding area with the lidar and the [slam_gmapping](http://wiki.ros.org/navigation/Tutorials/RobotSetup) ROS package. Follow the previous slam_gmapping tutorial to create a map for the navigation stack. 
-* In move_base.launch (launches the navigation stack), it uses AMCL as the localization alogrithm. The robot is a differential drive robot, so makes ure to change the AMCL launch from amcl_omni.launch to amcl_diff.launch.
+* [`move_base.launch`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/launch/move_base.launch)
+* The ROS navigation stack tutorial requires a map for move_base.launch (launches the ROS navigation stack). An empty map and be utilized by adding an all white pgm file. Alternatively, a map can be created of your surrounding area with the lidar and the [slam_gmapping](http://wiki.ros.org/navigation/Tutorials/RobotSetup) ROS package. Follow the previous slam_gmapping tutorial to create a map for the navigation stack. 
+* In move_base.launch (launches the navigation stack), it uses AMCL as the localization algorithm. The robot is a differential drive robot, so make sure to change the AMCL launch from amcl_omni.launch to amcl_diff.launch.
 
 ## Run Navigation Stack
 Now you should be able to run the navigation stack:
-* `roslaunch mpdr robot_configuration.launch`
-* `roslaunch mpdr move_base.launch`
+* `roslaunch mpdr robot_configuration.launch` --> launches the encoders, lidar, and any other sensor related files (tf's, scan filter, etc).
+* `roslaunch mpdr move_base.launch` --> launches the navigation stack
 
 With the two launch files running, you can pull up rviz (`rviz rviz`) and give the robot a navigation goal. Some topics that would be useful to add in your rviz window (Add, then Add by topic):
 * /odometry (whatever you odometry topic is called)
