@@ -2,8 +2,8 @@
 [About](https://github.com/hannabanana96/MPDR_Masters/wiki/01.-About) \
 [Raspberry Pi Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/04.-Raspberry-Pi-Setup) \
 [Sensor Setups](https://github.com/hannabanana96/MPDR_Masters/wiki/05.-Sensors-Setups) \
--- [Lidar](https://github.com/hannabanana96/MPDR_Masters/wiki/05.1-Lidar)
--- [GPS](https://github.com/hannabanana96/MPDR_Masters/wiki/05.2-GPS)
--- [IMU](https://github.com/hannabanana96/MPDR_Masters/wiki/05.3-IMU)
--- [Motor Controller](https://github.com/hannabanana96/MPDR_Masters/wiki/05.4-Motor-Controller)
--- [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders)
+-- [Lidar](https://github.com/hannabanana96/MPDR_Masters/wiki/05.1-Lidar) \
+-- [GPS](https://github.com/hannabanana96/MPDR_Masters/wiki/05.2-GPS) \
+-- [IMU](https://github.com/hannabanana96/MPDR_Masters/wiki/05.3-IMU) \
+-- [Motor Controller](https://github.com/hannabanana96/MPDR_Masters/wiki/05.4-Motor-Controller) \
+-- [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders) \
