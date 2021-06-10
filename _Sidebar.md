@@ -6,6 +6,7 @@
 -- [GPS](https://github.com/hannabanana96/MPDR_Masters/wiki/05.2-GPS) \
 -- [IMU](https://github.com/hannabanana96/MPDR_Masters/wiki/05.3-IMU) \
 -- [Motor Controller](https://github.com/hannabanana96/MPDR_Masters/wiki/05.4-Motor-Controller) \
+-- [Bumpers](https://github.com/hannabanana96/MPDR_Masters/wiki/05.6-Bumpers) \
 -- [Wheel Encoder](https://github.com/hannabanana96/MPDR_Masters/wiki/05.5-Wheel-Encoders) \
 [Navigation Stack Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) \
 -- Follow a Path \
