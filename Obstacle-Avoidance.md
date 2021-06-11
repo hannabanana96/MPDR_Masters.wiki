@@ -18,3 +18,5 @@ Obstacle Avoidance uses the ROS Navigation stack, similar to Path Following.
 ### Demo Video
 [![Obstacle Avoidance](http://img.youtube.com/vi/PTIseMlOFto/0.jpg)](http://www.youtube.com/watch?v=PTIseMlOFto "Delivery Robot Project: Obstacle Avoidance")
 
+# Improvements
+Look more into the variables and parameters that can be set in the yaml param files for the Navigation stack. I didn't have much time to dive into this.
