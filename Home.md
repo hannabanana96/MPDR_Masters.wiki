@@ -7,6 +7,7 @@ This is the primary location for documentation on the current status of the Mobi
 
 Hanna's Known Working Code Location: \
 Github: [MPDR_Masters](https://github.com/hannabanana96/MPDR_Masters)
+
 Contains code for the following features:
 * [Web App](https://github.com/hannabanana96/MPDR_Masters/tree/master/WebApp): Needs an Apache2 server to work with the php
 * [mpdr](https://github.com/hannabanana96/MPDR_Masters/tree/master/mpdr): ROS package for
@@ -25,6 +26,7 @@ Contains code for the following features:
 
 ECE/CS Teams Github Repo (I don't know whether this code is working or not): \
 Github: [Mobile-Robot-Package-Delivery](https://github.com/spencer-bain/Mobile-Robot-Package-Delivery)
+
 Contains code for the following features:
 * [Edge Detection](https://github.com/spencer-bain/Mobile-Robot-Package-Delivery/tree/main/edge_detection) - never fully implemented, was abandoned. The idea was to include edge detection in to the navigation algorithm so that the robot would stay in the middle of the sidewalks
 * [Face Detection/Blurring](https://github.com/spencer-bain/Mobile-Robot-Package-Delivery/tree/main/face_detection_bluring) - Kind of worked, but slowed down the Pi a considerable amount due to image processing. The current implementation posts video stream from the robot's onboard camera to Twitch, which is them embedded into the Web App. Doing this with Twitch requires a https server, which was NOT implemented. Consequently, this only works if the Web App is being viewed from localhost.
