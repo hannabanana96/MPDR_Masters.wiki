@@ -6,8 +6,8 @@ I followed the following two tutorials:
 
 # Simple Goal (One Goal)
 * Run the navigation stack
-    * `roslaunch mpdr robot_configuration.launch
-    * `roslaunch mpdr move_base.launch
+    * `roslaunch mpdr robot_configuration.launch1
+    * `roslaunch mpdr move_base.launch1
 * Give the robot an initial pose on RVIZ
 * Edit [`mpdr/src/simple_navigation_goals.py`](https://github.com/hannabanana96/MPDR_Masters/blob/master/mpdr/src/simple_navigation_goals.py) with the new goal (the goal.target.pose)
 * `rosrun mpdr simple_navigation_goals.py`
