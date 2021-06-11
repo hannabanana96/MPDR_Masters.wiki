@@ -1,4 +1,4 @@
-Obstacle Avoidance uses the ROS Navigation stack, similar to Path Following.
+Obstacle Avoidance uses the ROS Navigation stack, similar to Path Following. Obstacle avoidance occurs when the robot sees an object in its path. To test this implementation, run the navigation stack on the robot and give a goal that is just beyond an object. More information on how to run the navigation stack can be on the [Navigation Stack Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) page and the [Goal Navigation Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) page.
 
 ### Map of Kelley (not a complete map)
 ![Kelley Map](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_map_small.png)
