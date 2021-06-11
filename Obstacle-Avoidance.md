@@ -1,1 +1,20 @@
-fdsa
+Obstacle Avoidance uses the ROS Navigation stack, similar to Path Following.
+
+### Map of Kelley (not a complete map)
+![Kelley Map](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_map_small.png)
+
+### Adding Lidar Scans & Robot Position
+![Kelley Laser Map](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_laser_small.png)
+
+### Costmap Created by the ROS Navigation Stack
+![Kelley Costmap](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_laser_local_costmap_small.png)
+
+### Adding a Goal and a Path is Created
+![Kelley Goal](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_laser_local_goal_path_small.png)
+ 
+### Same as above but with the Costmap Added
+![Kelley All](https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/kelly_laser_local_costmap_goal_path_small.png)
+
+### Demo Video
+[![Obstacle Avoidance](http://img.youtube.com/vi/PTIseMlOFto/0.jpg)](http://www.youtube.com/watch?v=PTIseMlOFto "Delivery Robot Project: Obstacle Avoidance")
+
