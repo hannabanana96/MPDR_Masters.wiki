@@ -5,7 +5,7 @@ This is the primary location for documentation on the current status of the Mobi
   <img src="https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/robo_2_small.jpg">
 </p>
 
-Hanna's Known Working Code Location: \
+# Hanna's Known Working Code Location: 
 Github: [MPDR_Masters](https://github.com/hannabanana96/MPDR_Masters)
 
 Contains code for the following features:
@@ -24,7 +24,7 @@ Contains code for the following features:
 * [rplidar_ros](https://github.com/hannabanana96/MPDR_Masters/tree/master/rplidar_ros): The lidar sensor package
 * [ublox_gps](https://github.com/hannabanana96/MPDR_Masters/tree/master/ublox_gps): The GPS sensor package
 
-ECE/CS Teams Github Repo (I don't know whether this code is working or not): \
+# ECE/CS Teams Github Repo (I don't know whether this code is working or not):
 Github: [Mobile-Robot-Package-Delivery](https://github.com/spencer-bain/Mobile-Robot-Package-Delivery)
 
 Contains code for the following features:
