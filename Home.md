@@ -5,6 +5,9 @@ This is the primary location for documentation on the current status of the Mobi
   <img src="https://github.com/hannabanana96/MPDR_Masters/blob/master/docs/pics/robo_2_small.jpg">
 </p>
 
+# Project Presentation
+[Advancing a Delivery Robot Research System with Undergraduate Teams - Design, Implementation, and Reflection](https://docs.google.com/presentation/d/e/2PACX-1vSla-nAKVrMs1F2mTzjd2_aEbm_C4HksCl_67knYylfuiTeSV2FjK4kgA6kHvkXawQb9DTF50_MUYGG/pub?start=false&loop=false&delayms=3000)
+
 # Hanna's Known Working Code Location: 
 Github: [MPDR_Masters](https://github.com/hannabanana96/MPDR_Masters)
 
