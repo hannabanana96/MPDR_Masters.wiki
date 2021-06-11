@@ -1,4 +1,4 @@
-Path following uses the ROS Navigation Stack. 
+Path following uses the ROS Navigation Stack. Details on how to perform robot navigation can be found on the [Navigation Stack Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Navigation-Stack-Setup) page and the [Goal Navigation Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/Goal-Navigation-Setup) page.
 
 # Autonomous Navigation (4 Goals - Larger Area)
 Path the Robot took (this is looking at the odometry topic) \
