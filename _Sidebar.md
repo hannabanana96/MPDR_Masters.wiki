@@ -1,5 +1,6 @@
 [Home](https://github.com/hannabanana96/MPDR_Masters/wiki) \
 [About](https://github.com/hannabanana96/MPDR_Masters/wiki/01.-About) \
+[System Design and Architecture](https://github.com/hannabanana96/MPDR_Masters/wiki/System-Design-and-Architecture) \
 [Raspberry Pi Setup](https://github.com/hannabanana96/MPDR_Masters/wiki/04.-Raspberry-Pi-Setup) \
 [Sensor Setups](https://github.com/hannabanana96/MPDR_Masters/wiki/05.-Sensors-Setups) \
 -- [Lidar](https://github.com/hannabanana96/MPDR_Masters/wiki/05.1-Lidar) \
